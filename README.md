@@ -1,32 +1,45 @@
 # ZGB
 *zig game boy*
 
+> [!WARNING] 
+> This project is currently not building anymore
+> Due to the release of zig 0.17.x, some lib files (at least on my computer) are not building, and dependencies are still not up to date
+> I will 
+> 1. Wait until the dependencies updates
+> 2. Take the time to fix the dependencies myself (which can take quite some time)
+> 3. Change dependencies (which will take a lot of time)
+> It is even more sad because changed computer and lost the previous build, so even I can't use my previously fine working program :sad:
+
 ZGB is a gameboy emulator written in zig !
-This is more of a learning project than a real project, don't attempt to use it
+This started more as a learning project than a real thing, but now I quite like it.
+There are still a lot of work pending, but it's usable for some games.
 
-# Features
-- [x] CPU Emulation
-- [x] Step debugger
-- [x] Basic decompiler
-- [ ] Sound (WIP)
+It uses sokol and cimgui for the UI, and a custom engine for the emulator part
 
-# Supported games
-- Tetris
-- Dr mario
+# How to use
+1. Install zig if it's not done yet
+2. Download the zip file of the project
+3. run the following command
+```sh
+# dev mode
+zig build run
 
-# Passed tests
-## Blargg test roms
-- [ ] CPU
-    - [x] 01-special
-    - [x] 02-interrupts
-    - [x] 03-op sp,hl
-    - [x] 04-op r,imm
-    - [x] 05-op rp
-    - [x] 06-ld r,r
-    - [x] 07-jr,jp,call,ret,reti
-    - [x] 08-misc instr
-    - [x] 09-op r,r
-    - [x] 10-bit ops
-    - [x] 11-op a, (hl)
-- [ ] Instr timing
-- [ ] Interrupt time
+# build
+zig build -Doptimize=fast
+./zig-out/bin/zgb
+```
+
+# Contributions
+Contributions are welcome !
+If you want to add any feature or fix a bug, please open a PR I will be happy to check it with you !
+
+
+# Licence
+This program is under the `GPL-3.0` licence, meaning you can freely use it for commercial or private use, but you must disclose the sources.  
+There are a few others things to check, please read [the full licence](./LICENCE.md) before going further.
+
+# Credits
+- Elouann NICOLAS
+
+# Thanks
+- [pandocs](https://gbdev.io/pandocs/) for it's huge amount of informations and details
