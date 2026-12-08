@@ -5,7 +5,8 @@
 > [!WARNING] 
 > This project is currently not building anymore
 > Due to the release of zig 0.17.x, some lib files (at least on my computer) are not building, and dependencies are still not up to date
-> I will 
+> 
+> So I will either
 > 1. Wait until the dependencies updates
 > 2. Take the time to fix the dependencies myself (which can take quite some time)
 > 3. Change dependencies (which will take a lot of time)
