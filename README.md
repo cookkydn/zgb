@@ -1,5 +1,6 @@
+![banner](./img/banner.png)
 # ZGB
-*zig game boy*
+
 
 > [!WARNING] 
 > This project is currently not building anymore
@@ -29,6 +30,10 @@ zig build run
 zig build -Doptimize=fast
 ./zig-out/bin/zgb
 ```
+
+# What does ZGB mean ?
+Simply **Zig GameBoy** :wink:  
+Yes, I didn't work hard on it
 
 # Contributions
 Contributions are welcome !
