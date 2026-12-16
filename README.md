@@ -3,7 +3,7 @@
 
 
 > [!WARNING] 
-> This project is currently not building anymore due to the release of zig 0.17.0
+> This project is currently not building anymore due to the release of zig 0.17.0  
 > However the branch `dvui-testing` (where I try to change the ui lib to DVUI) is up to date (still on zig 0.16.0 but on a pinned version)
 
 ZGB is a gameboy emulator written in zig !
