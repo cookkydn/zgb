@@ -3,15 +3,8 @@
 
 
 > [!WARNING] 
-> This project is currently not building anymore
-> Due to the release of zig 0.17.x, some lib files (at least on my computer) are not building, and dependencies are still not up to date
-> 
-> So I will either
-> 1. Wait until the dependencies updates
-> 2. Take the time to fix the dependencies myself (which can take quite some time)
-> 3. Change dependencies (which will take a lot of time)
-> 
-> It is even more sad because I changed computer recently and lost the previous build, so even I can't use my previously fine working program :cry:
+> This project is currently not building anymore due to the release of zig 0.17.0
+> However the branch `dvui-testing` (where I try to change the ui lib to DVUI) is up to date (still on zig 0.16.0 but on a pinned version)
 
 ZGB is a gameboy emulator written in zig !
 This started more as a learning project than a real thing, but now I quite like it.
